@@ -1,0 +1,10 @@
+node_modules/
+ai-crm/node_modules/
+dist/
+ai-crm/dist/
+.env
+.env.*
+__pycache__/
+*.pyc
+.venv/
+venv/
